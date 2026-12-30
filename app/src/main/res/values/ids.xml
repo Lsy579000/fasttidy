@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tag_pressable" type="id" />
+    <item name="tag_video_pane" type="id" />
+    <item name="tag_generation" type="id" />
+</resources>
